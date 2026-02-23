@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f6f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* WRAPPER */
+.wrapper {
+  position: relative;
+}
+
+/* SOFT GLOW */
+.glow {
+  position: absolute;
+  inset: -120px;
+  background:
+    radial-gradient(circle at left, rgba(106,92,255,0.18), transparent 60%),
+    radial-gradient(circle at right, rgba(154,140,255,0.18), transparent 60%);
+  filter: blur(120px);
+  z-index: 0;
+}
+
+/* APP CARD */
+.app {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+.topbar {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 16px;
+  color: #6a5cff;
+}
+
+/* INNER CARD */
+.card {
+  background: #f7f8ff;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+/* FORM */
+label {
+  font-size: 14px;
+  color: #555;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0 12px 0;
+  border-radius: 10px;
+  border: 1px solid #e3e3e3;
+  font-size: 16px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #6a5cff;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6a5cff, #9a8cff);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(106,92,255,0.35);
+}
+
+/* RESULT */
+.hasil {
+  margin-top: 16px;
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+}

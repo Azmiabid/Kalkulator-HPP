@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Jualin - Kalkulator HPP</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="wrapper">
+    <div class="glow"></div>
+
+    <div class="app">
+      <div class="topbar">💸 Jualin</div>
+
+      <div class="card">
+        <h2>Kalkulator HPP</h2>
+
+        <label>Biaya Bahan</label>
+        <input id="bahan" type="text" placeholder="Rp 0">
+
+        <label>Biaya Lain-lain</label>
+        <input id="lain" type="text" placeholder="Rp 0">
+
+        <label>Jumlah Produk</label>
+        <input id="jumlah" type="number" placeholder="0">
+
+        <label>Target Untung (%)</label>
+        <input id="margin" type="number" value="20">
+
+        <button onclick="hitung()">Hitung</button>
+
+        <div class="hasil">
+          <div>HPP / pcs: <b id="hpp">Rp 0</b></div>
+          <div>Harga Jual: <b id="jual">Rp 0</b></div>
+          <div>Untung / pcs: <b id="untung">Rp 0</b></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
